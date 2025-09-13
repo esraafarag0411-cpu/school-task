@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Form to register a new student -->
+<h2>Register Student</h2>
+<form id="studentForm" class="student-form">
+    <!-- Student name input -->
+    <input type="text" id="name" placeholder="Student Name" required>
+    <!-- Student age input -->
+    <input type="number" id="age" placeholder="Age" required>
+
+    <!-- Container for multiple courses -->
+    <div id="coursesContainer">
+        <div class="course">
+            <!-- Course name input -->
+            <input type="text" placeholder="Course Name" class="courseName" required>
+            <!-- Course grade input -->
+            <input type="number" placeholder="Grade" class="courseGrade" required>
+        </div>
+    </div>
+
+    <!-- Button to add more courses -->
+    <button type="button" id="addCourseBtn" class="btn btn-add">Add More Course</button>
+    <!-- Submit button for the form -->
+    <button type="submit" class="btn btn-submit">Submit</button>
+</form>
+
+<!-- Table to display all registered students -->
+<h2>Registered Students</h2>
+<table id="studentTable">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Average</th>
+        <th>Courses</th>
+    </tr>
+    </thead>
+    <tbody>
+    <!-- Students will be displayed here dynamically -->
+    </tbody>
+</table>
+
+<!-- Link to external JavaScript file -->
+<script src="script.js"></script>
+</body>
+</html>

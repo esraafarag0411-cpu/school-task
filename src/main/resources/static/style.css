@@ -1,0 +1,105 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f0f2f5;
+    margin: 30px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.student-form {
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.student-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.student-form input:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+.course {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.course input {
+    flex: 1;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-add {
+    background: #ffc107;
+    color: #fff;
+}
+
+.btn-add:hover {
+    background: #e0a800;
+}
+
+.btn-submit {
+    background: #28a745;
+    color: #fff;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background: #218838;
+}
+
+/* جدول الطلاب */
+#studentTable {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+#studentTable th, #studentTable td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+#studentTable thead {
+    background: #007BFF;
+    color: #fff;
+    font-weight: bold;
+}
+
+#studentTable tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+#studentTable tbody tr:hover {
+    background: #e0f0ff;
+}
